@@ -672,3 +672,22 @@ a:focus-visible,button:focus-visible{outline:2px solid #8bb9ff;outline-offset:4p
     to { opacity: 1; transform: translate3d(0, 0, 0); }
   }
 }
+
+
+/* Keyboard and touch-target refinements */
+html { scroll-padding-top: 82px; }
+:where(a, button, input, textarea, select):focus-visible {
+  outline: 2px solid #8bb9ff;
+  outline-offset: 4px;
+}
+@media (max-width: 700px) {
+  .menu-toggle {
+    width: 44px;
+    height: 44px;
+  }
+  .primary-nav > a {
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+  }
+}

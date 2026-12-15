@@ -43,6 +43,12 @@ export function SiteHeader() {
     };
   }, [open]);
 
+  useEffect(() => {
+    if (!open) return;
+    const firstLink = headerRef.current?.querySelector<HTMLAnchorElement>("#primary-navigation a");
+    firstLink?.focus();
+  }, [open]);
+
   useEffect(() => setOpen(false), [pathname]);
 
   return (

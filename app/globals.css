@@ -691,3 +691,79 @@ html { scroll-padding-top: 82px; }
     align-items: center;
   }
 }
+
+/* Ori public site visual refinement */
+.site-header {
+  box-shadow: 0 10px 34px rgba(0, 0, 0, .12);
+}
+.brand-mark {
+  box-shadow: 0 0 24px rgba(87, 152, 245, .10);
+  transition: border-color .18s ease, box-shadow .18s ease, transform .18s ease;
+}
+.brand:hover .brand-mark {
+  border-color: #d2e5ff;
+  box-shadow: 0 0 28px rgba(87, 152, 245, .24);
+  transform: rotate(-6deg);
+}
+.primary-nav > a {
+  transition: color .16s ease, border-color .16s ease, background-color .16s ease;
+}
+.nav-cta:hover {
+  border-color: #7899c2;
+  background: rgba(67, 103, 148, .12);
+}
+.architecture-card {
+  border-color: #35485e;
+  box-shadow: 0 30px 90px rgba(0, 0, 0, .24), 0 0 70px rgba(64, 112, 174, .07);
+}
+.architecture-node,
+.architecture-secondary-card {
+  transition: border-color .18s ease, background-color .18s ease, transform .18s ease, box-shadow .18s ease;
+}
+.architecture-node:hover,
+.architecture-secondary-card:hover {
+  border-color: #6f96c2;
+  background-color: rgba(57, 91, 132, .16);
+  box-shadow: 0 9px 24px rgba(0, 0, 0, .14);
+  transform: translateY(-2px);
+}
+.product-row {
+  transition: padding .18s ease, background-color .18s ease, border-color .18s ease;
+}
+.product-row:hover {
+  padding-right: 12px;
+  padding-left: 12px;
+  background: linear-gradient(90deg, rgba(62, 101, 149, .10), rgba(62, 101, 149, .025));
+}
+.feature-card {
+  transition: border-color .18s ease, background .18s ease, transform .18s ease;
+}
+.feature-card:hover {
+  border-color: #405a78;
+  background: linear-gradient(145deg, #151f2c, #0d1219);
+  transform: translateY(-2px);
+}
+:where(a, button, input, textarea, select):focus-visible {
+  outline-color: #a6cbfa;
+  outline-offset: 4px;
+}
+@media (max-width: 700px) {
+  .site-header { height: auto; min-height: 68px; }
+  .header-inner { min-height: 68px; }
+  .product-row:hover { padding-right: 0; padding-left: 0; }
+  .feature-card:hover,
+  .architecture-node:hover,
+  .architecture-secondary-card:hover { transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .brand-mark,
+  .primary-nav > a,
+  .architecture-node,
+  .architecture-secondary-card,
+  .product-row,
+  .feature-card { transition: none !important; }
+  .brand:hover .brand-mark,
+  .architecture-node:hover,
+  .architecture-secondary-card:hover,
+  .feature-card:hover { transform: none; }
+}

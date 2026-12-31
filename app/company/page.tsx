@@ -55,7 +55,7 @@ export default function CompanyPage() {
               The first projects mostly ran locally. That made it practical to test software and model ideas on the hardware available at the time. The work was hands-on: build something, see where it failed, and adjust it.
             </p>
             <p>
-              Later, different needs led to separate applications and services. Ori Platform became the user-facing workspace; Developer Platform holds developer project records and documentation; Ori Mechanic remains an independent engineering project.
+              Later, different needs led to separate applications and services. Ori Platform became the user-facing workspace, while Developer Platform became a separate workspace for developer project records and documentation.
             </p>
           </div>
 
@@ -87,15 +87,6 @@ export default function CompanyPage() {
                 </p>
               </div>
             </article>
-            <article>
-              <span>04</span>
-              <div>
-                <h3>Independent engineering</h3>
-                <p>
-                  Ori Mechanic continues as a separate project with its own development and permission boundaries.
-                </p>
-              </div>
-            </article>
           </div>
         </section>
 
@@ -120,15 +111,6 @@ export default function CompanyPage() {
             </article>
             <article>
               <span>02</span>
-              <div>
-                <h3>Ori Mechanic</h3>
-                <p>
-                  An independent project in development for isolated software tasks, explicit permissions, and human review.
-                </p>
-              </div>
-            </article>
-            <article>
-              <span>03</span>
               <div>
                 <h3>Ori Developer Platform</h3>
                 <p>

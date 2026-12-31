@@ -882,3 +882,110 @@ html { scroll-padding-top: 82px; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
 }
+
+/* Ori visual refinement — quiet contrast, stronger hierarchy, precise interactions */
+body {
+  background-image:
+    radial-gradient(ellipse at 84% 4%, rgba(77, 132, 204, .10), transparent 34%),
+    linear-gradient(180deg, rgba(18, 28, 42, .24), transparent 420px);
+  background-attachment: fixed;
+}
+.site-header {
+  background: rgba(9, 11, 15, .91);
+  border-bottom-color: rgba(137, 169, 208, .13);
+}
+.header-inner { min-height: 76px; }
+.brand-mark {
+  box-shadow: 0 0 0 4px rgba(99, 151, 215, .055), 0 5px 18px rgba(47, 107, 178, .12);
+}
+.primary-nav { gap: clamp(16px, 2.2vw, 30px); }
+.primary-nav .nav-link {
+  min-height: 38px;
+  display: inline-flex;
+  align-items: center;
+  border-bottom: 1px solid transparent;
+  transition: color .16s ease, border-color .16s ease;
+}
+.primary-nav .nav-link:hover,
+.primary-nav .nav-link.is-active {
+  color: #edf5ff;
+  border-bottom-color: rgba(139, 185, 255, .55);
+}
+.nav-cta {
+  border-color: #405774;
+  background: rgba(52, 91, 137, .12);
+  transition: background .16s ease, border-color .16s ease;
+}
+.nav-cta:hover { border-color: #7ea8d8; background: rgba(65, 111, 164, .22); }
+.hero-editorial {
+  gap: clamp(42px, 6vw, 88px);
+  padding-top: clamp(66px, 7vw, 92px);
+  padding-bottom: clamp(70px, 8vw, 104px);
+}
+.hero-editorial .hero-content { max-width: 650px; }
+.hero-editorial .hero h1 { letter-spacing: -.035em; }
+.architecture-card {
+  border-color: #3b4b60;
+  border-radius: 16px;
+  box-shadow: 0 28px 82px rgba(0, 0, 0, .30), inset 0 1px 0 rgba(255,255,255,.035);
+}
+.architecture-card-header { padding-bottom: 17px; border-bottom: 1px solid rgba(129, 158, 193, .12); }
+.architecture-node,
+.architecture-secondary-card {
+  border-color: #35465a;
+  border-radius: 10px;
+  background: linear-gradient(140deg, rgba(29, 43, 60, .8), rgba(17, 25, 36, .92));
+}
+.architecture-secondary-grid { grid-template-columns: minmax(0, 1fr); }
+.architecture-secondary-card { min-height: 72px; }
+.architecture-note { color: #9eacbd; }
+.section-wrap { width: min(100%, 1236px); }
+.intro-band { padding-top: clamp(74px, 8vw, 105px); padding-bottom: clamp(76px, 8vw, 112px); }
+.product-row {
+  position: relative;
+  border-radius: 10px;
+  transition: background .18s ease, border-color .18s ease, transform .18s ease;
+}
+.product-row:hover {
+  background: linear-gradient(90deg, rgba(42, 67, 96, .18), rgba(42, 67, 96, .035));
+  transform: translateX(3px);
+}
+.product-row-action { display: flex; min-width: 150px; flex-direction: column; align-items: flex-end; gap: 11px; }
+.project-status {
+  padding: 5px 8px;
+  border: 1px solid #34485f;
+  border-radius: 999px;
+  background: rgba(79, 119, 168, .10);
+}
+.status-active { border-color: #3d705c; background: rgba(65, 133, 96, .12); }
+.button { box-shadow: 0 5px 18px rgba(0, 0, 0, .10); }
+.button:focus-visible, .text-link:focus-visible, .row-link:focus-visible {
+  outline: 2px solid #a8cefa;
+  outline-offset: 4px;
+}
+.subpage { padding-top: clamp(58px, 7vw, 88px); }
+.page-intro { max-width: 830px; }
+.page-intro h1 { letter-spacing: -.035em; }
+.catalog-item, .technology-row, .company-story, .story-section, .status-overview, .status-component {
+  border-color: rgba(123, 151, 184, .19);
+}
+.catalog-item { transition: background .18s ease; }
+.catalog-item:hover { background: rgba(43, 66, 91, .12); }
+.status-component {
+  border-radius: 10px;
+  background: linear-gradient(125deg, rgba(20, 29, 41, .92), rgba(14, 20, 29, .88));
+}
+@media (max-width: 900px) {
+  .hero-editorial { grid-template-columns: minmax(0, 1fr); }
+  .architecture-card { width: 100%; max-width: 650px; justify-self: start; }
+}
+@media (max-width: 640px) {
+  .product-row { padding: 24px 8px; }
+  .product-row-action { align-items: flex-start; min-width: 0; }
+  .hero-editorial { padding-left: 18px; padding-right: 18px; }
+  .architecture-card { padding: 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .product-row, .catalog-item, .nav-cta { transition: none !important; }
+  .product-row:hover { transform: none; }
+}

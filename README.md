@@ -1,6 +1,6 @@
 # Ori — official website
 
-The public website for Ori's projects, technical overview, research notes, updates, and service status. This repository is intentionally separate from Ori Platform, Ori Developer Platform, and Ori Mechanic.
+The public website for Ori's projects, technical overview, research notes, updates, and service status. This repository is intentionally separate from Ori Platform and Ori Developer Platform.
 
 ## Stack
 

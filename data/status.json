@@ -43,14 +43,6 @@
       "monitorUrl": "https://ori-developer-platform.vercel.app/"
     },
     {
-      "id": "ori-mechanic",
-      "name": "Ori Mechanic",
-      "description": "Ori Mechanic is an independent engineering project. This check confirms that its public project repository is reachable; it does not test a running service.",
-      "state": "unmonitored",
-      "url": "https://github.com/30lnewcomb-byte/ori-mechanic",
-      "monitorUrl": "https://api.github.com/repos/30lnewcomb-byte/ori-mechanic"
-    },
-    {
       "id": "render-platform",
       "name": "Render platform",
       "description": "Render provides hosting for some Ori services. This listing reflects incidents and maintenance reported across Render’s platform.",

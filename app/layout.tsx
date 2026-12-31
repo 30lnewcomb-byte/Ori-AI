@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     default: "Ori — Independent AI and software projects",
     template: "%s — Ori"
   },
-  description: "Ori is a personal project with a chat workspace, a separate AI runtime, a developer workspace, and independent engineering work.",
+  description: "Ori is a personal project with a chat workspace, a separate AI runtime, and a developer workspace.",
   icons: { icon: "/ori-mark.svg" },
   openGraph: {
     title: "Ori — Independent AI and software projects",

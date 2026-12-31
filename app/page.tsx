@@ -3,7 +3,7 @@ import Link from "next/link";
 const projects = [
   { number: "01", name: "Ori Platform", category: "AI platform", status: "Active project", description: "The user-facing chat workspace, connected to the separate Ori Intelligence runtime through a server-side API.", href: "https://ori-platform.vercel.app", action: "Open Ori Platform" },
   { number: "02", name: "Ori Developer Platform", category: "Developer workspace", status: "In development", description: "A separate workspace for developer project records and documentation. API access and model administration are still in development.", href: "https://ori-developer-platform.vercel.app", action: "Visit developer platform" },
-  { number: "03", name: "Ori Mechanic", category: "Independent engineering", status: "In development", description: "An engineering project in development for isolated tasks and explicit permissions.", href: "https://github.com/30lnewcomb-byte/ori-mechanic", action: "View project on GitHub" }
+  { number: "03", name: "Ori Mechanic", category: "Internal engineering", status: "Internal tool", description: "A private maintenance and troubleshooting tool for Ori infrastructure. Its source code and operating interface are not public.", action: "Internal system" }
 ];
 
 export default function HomePage() {
@@ -13,7 +13,7 @@ export default function HomePage() {
         <div className="hero-content" data-reveal>
           <div className="eyebrow"><span className="eyebrow-dot" /> PERSONAL TECHNOLOGY PROJECT</div>
           <h1>What if I built my <span>own AI?</span></h1>
-          <p className="hero-copy">I began Ori while trying to decide which AI to use. That question turned into an experiment in building one myself. The work now includes a chat workspace, a separate AI runtime, a developer workspace, and an independent engineering project.</p>
+          <p className="hero-copy">I began Ori while trying to decide which AI to use. That question turned into an experiment in building one myself. The work now includes a chat workspace, a separate AI runtime, a developer workspace, and an internal maintenance tool.</p>
           <div className="hero-actions">
             <Link className="button button-primary" href="/products">Explore the projects <span aria-hidden="true">↗</span></Link>
             <Link className="button button-secondary" href="/company">Read the story</Link>
@@ -68,7 +68,7 @@ export default function HomePage() {
             <article className="architecture-secondary-card">
               <span className="architecture-secondary-mark" aria-hidden="true">◇</span>
               <strong>Ori Mechanic</strong>
-              <small>Independent engineering project</small>
+              <small>Private maintenance and troubleshooting tool</small>
             </article>
           </div>
 
@@ -82,13 +82,13 @@ export default function HomePage() {
         <p className="section-kicker">HOW THE PROJECTS FIT</p>
         <div className="intro-band-content">
           <h2>What each project does.</h2>
-          <p>Ori Platform is the user-facing AI workspace and connects to Ori Intelligence through a server-side API. Developer Platform provides developer project records and documentation. Ori Mechanic is an independent engineering project.</p>
+          <p>Ori Platform is the user-facing AI workspace and connects to Ori Intelligence through a server-side API. Developer Platform provides developer project records and documentation. Ori Mechanic is a private internal maintenance tool.</p>
         </div>
       </section>
 
       <section className="products-section section-wrap" data-reveal>
         <div className="section-heading">
-          <div><p className="section-kicker">THE PROJECTS</p><h2>Three projects, separate roles.</h2></div>
+          <div><p className="section-kicker">THE PROJECTS</p><h2>Two public workspaces. One internal tool.</h2></div>
           <Link className="text-link" href="/products">Explore all projects <span aria-hidden="true">↗</span></Link>
         </div>
         <div className="product-list">
@@ -102,7 +102,7 @@ export default function HomePage() {
               </div>
               <div className="product-row-action">
                 <span className={project.status === "Active project" ? "project-status status-active" : "project-status"}>{project.status}</span>
-                <a className="row-link" href={project.href} target="_blank" rel="noreferrer">{project.action} <span aria-hidden="true">↗</span></a>
+                {project.href ? <a className="row-link" href={project.href} target="_blank" rel="noreferrer">{project.action} <span aria-hidden="true">↗</span></a> : <span className="row-link">{project.action}</span>}
               </div>
             </article>
           ))}

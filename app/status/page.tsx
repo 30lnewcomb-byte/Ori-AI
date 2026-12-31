@@ -139,7 +139,7 @@ export default async function StatusPage() {
           )}
         </section>
 
-        <section className="status-footnote" aria-label="About these status checks"><h2>About these updates</h2><p>Service checks run when this page is loaded or refreshed. They show a point-in-time result, not a continuous uptime history or an uptime percentage. Hosting-platform updates come from the platforms’ own published status feeds.</p><p>A failed service check does not automatically mean the hosting provider is down. A service may be starting up, temporarily unreachable, or experiencing an issue of its own. The Ori Mechanic listing checks whether its public project repository can be reached; it does not yet measure a running Mechanic service.</p></section>
+        <section className="status-footnote" aria-label="About these status checks"><h2>About these updates</h2><p>Service checks run when this page is loaded or refreshed. They show a point-in-time result, not a continuous uptime history or an uptime percentage. Hosting-platform updates come from the platforms’ own published status feeds.</p><p>A failed service check does not automatically mean the hosting provider is down. A service may be starting up, temporarily unreachable, or experiencing an issue of its own. </p></section>
       </div>
     </main>
   );
